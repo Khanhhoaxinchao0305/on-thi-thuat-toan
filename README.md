@@ -8,8 +8,9 @@ Muốn học khi không có mạng thì tải `index.html` về rồi mở bằn
 
 - Cấu trúc đề thi và lịch học tự chia theo giờ thi
 - Lý thuyết 6 chương bằng tiếng Việt, kèm 31 bài viết mẫu tiếng Anh
-- Luyện 24 dạng bài với số liệu đổi mỗi lần, có lời giải từng bước
-- Thi thử 90 phút có tính giờ và chấm điểm trắc nghiệm
+- Luyện 24 dạng bài với số liệu đổi mỗi lần, có lời giải từng bước, bằng tiếng Việt hoặc tiếng Anh
+- Trắc nghiệm theo từng chương, bằng tiếng Việt hoặc tiếng Anh
+- Thi thử 90 phút có tính giờ và chấm điểm trắc nghiệm: 7 đề tiếng Việt, 7 đề tiếng Anh
 
 ## Bản in
 
